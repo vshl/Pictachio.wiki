@@ -1,0 +1,10 @@
+# Journal entries for Pictachio android project
+
+### Week 1: 9/24/15
+
+* Worked on the tutorials: Fragments, List, Navigation Drawer and TabLayout.
+* Created a new android studio project for Pictachio and committed to Github.
+* Created Main activity within the project.
+* Currently reading up the documentation on implementing the Toolbar and Navigation Drawer for the Main activity. I read up on the difference between the ActionBar and Toolbar. The recommended design pattern is the to implement the toolbar which is new to Lollipop.
+
+
