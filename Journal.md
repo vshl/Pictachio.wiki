@@ -12,3 +12,4 @@
 * Reimplemented the navigation drawer from ground up. Implemented menu for the drawer.
 * Implemented FAB (floating action button) to call camera.
 * Implemented intent on the FAB to launch the camera.
+* Coming week, plan is to read, understand and implement the Picasso library to load images from the storage.
