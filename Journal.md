@@ -13,3 +13,9 @@
 * Implemented FAB (floating action button) to call camera.
 * Implemented intent on the FAB to launch the camera.
 * Coming week, plan is to read, understand and implement the Picasso library to load images from the storage.
+
+### Week 3: 10/08/15
+* Fully integrated camera.
+* Camera takes photos and saves file in the camera roll directory.
+* After taking photo, camera returns to the main activity.
+* Laying groundwork for the gallery grid (needs lot of work).
