@@ -19,3 +19,8 @@
 * Camera takes photos and saves file in the camera roll directory.
 * After taking photo, camera returns to the main activity.
 * Laying groundwork for the gallery grid (needs lot of work).
+
+### Week 4: 10/15/15
+* Added gallery fragment.
+* Integrated fragments in the navigation view.
+* Currently working on loading images from the external storage using CursorLoader.
