@@ -24,3 +24,15 @@
 * Added gallery fragment.
 * Integrated fragments in the navigation view.
 * Currently working on loading images from the external storage using CursorLoader.
+
+### Week 5: 10/22/15
+* Continued working on the gallery grid.
+* Created an Adapter to bind images to the view.
+* Imported Ion Library to crop the image.
+* Populated GridView with images from SD card.
+
+### Week 6: 10/29/15
+* New launcher icon.
+* Added RecyclerView to replace GridView.
+* Added new DetailActivity for full view images.
+* Coming week is to integrate/convert the Array adapter to the RecyclerView.
