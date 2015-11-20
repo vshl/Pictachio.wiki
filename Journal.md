@@ -36,3 +36,16 @@
 * Added RecyclerView to replace GridView.
 * Added new DetailActivity for full view images.
 * Coming week is to integrate/convert the Array adapter to the RecyclerView.
+
+### Week 7: 11/05/15
+* Implemented RecyclerView.
+* Reimplemented the ImageAdapter in a RecyclerView ViewHolder.
+
+### Week 8: 11/12/15
+* Images now load in the RecyclerView.
+* Tapping on individual images loads the image in its own activity.
+* Started working on Chromecast implementation.
+
+### Week 9: 11/19/15
+* Chromecast implementation still in progress.
+* Had trouble hacking through creating a local server to serve the images to a cast clients.
