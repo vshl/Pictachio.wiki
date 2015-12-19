@@ -49,3 +49,20 @@
 ### Week 9: 11/19/15
 * Chromecast implementation still in progress.
 * Had trouble hacking through creating a local server to serve the images to a cast clients.
+
+## Week 10: 11/26/15
+* Continue to work on Chromecast implementation
+* Got videos to load in a separate fragment
+
+## Week 11: 12/3/15
+* Implemented DeepZoom for individual images in the Detail Activity
+* Dropped plan to implement Chromecast features owing to shortage of time.
+* Plan to refine the app.
+
+## Week 12: 12/10/15
+* Week of finals
+
+## Week 13: 12/17/15
+* Continued working on refinements and bug fixes
+* Fixed the app stutter and improved performance
+* Final week of polish done to the app.
